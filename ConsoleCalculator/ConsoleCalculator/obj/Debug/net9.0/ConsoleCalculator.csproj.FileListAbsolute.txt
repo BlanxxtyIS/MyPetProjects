@@ -1,0 +1,15 @@
+D:\C#\ConsoleCalculator\ConsoleCalculator\bin\Debug\net9.0\ConsoleCalculator.exe
+D:\C#\ConsoleCalculator\ConsoleCalculator\bin\Debug\net9.0\ConsoleCalculator.deps.json
+D:\C#\ConsoleCalculator\ConsoleCalculator\bin\Debug\net9.0\ConsoleCalculator.runtimeconfig.json
+D:\C#\ConsoleCalculator\ConsoleCalculator\bin\Debug\net9.0\ConsoleCalculator.dll
+D:\C#\ConsoleCalculator\ConsoleCalculator\bin\Debug\net9.0\ConsoleCalculator.pdb
+D:\C#\ConsoleCalculator\ConsoleCalculator\obj\Debug\net9.0\ConsoleCalculator.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\ConsoleCalculator\ConsoleCalculator\obj\Debug\net9.0\ConsoleCalculator.AssemblyInfoInputs.cache
+D:\C#\ConsoleCalculator\ConsoleCalculator\obj\Debug\net9.0\ConsoleCalculator.AssemblyInfo.cs
+D:\C#\ConsoleCalculator\ConsoleCalculator\obj\Debug\net9.0\ConsoleCalculator.csproj.CoreCompileInputs.cache
+D:\C#\ConsoleCalculator\ConsoleCalculator\obj\Debug\net9.0\ConsoleCalculator.sourcelink.json
+D:\C#\ConsoleCalculator\ConsoleCalculator\obj\Debug\net9.0\ConsoleCalculator.dll
+D:\C#\ConsoleCalculator\ConsoleCalculator\obj\Debug\net9.0\refint\ConsoleCalculator.dll
+D:\C#\ConsoleCalculator\ConsoleCalculator\obj\Debug\net9.0\ConsoleCalculator.pdb
+D:\C#\ConsoleCalculator\ConsoleCalculator\obj\Debug\net9.0\ConsoleCalculator.genruntimeconfig.cache
+D:\C#\ConsoleCalculator\ConsoleCalculator\obj\Debug\net9.0\ref\ConsoleCalculator.dll

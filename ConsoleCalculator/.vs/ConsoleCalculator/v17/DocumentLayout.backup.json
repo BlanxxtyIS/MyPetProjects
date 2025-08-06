@@ -3,8 +3,20 @@
   "WorkspaceRootPath": "D:\\C#\\ConsoleCalculator\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{72491591-FA44-4672-93B6-0F590332EC45}|ConsoleCalculator\\ConsoleCalculator.csproj|d:\\c#\\consolecalculator\\consolecalculator\\gameengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72491591-FA44-4672-93B6-0F590332EC45}|ConsoleCalculator\\ConsoleCalculator.csproj|solutionrelative:consolecalculator\\gameengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72491591-FA44-4672-93B6-0F590332EC45}|ConsoleCalculator\\ConsoleCalculator.csproj|d:\\c#\\consolecalculator\\consolecalculator\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72491591-FA44-4672-93B6-0F590332EC45}|ConsoleCalculator\\ConsoleCalculator.csproj|solutionrelative:consolecalculator\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{72491591-FA44-4672-93B6-0F590332EC45}|ConsoleCalculator\\ConsoleCalculator.csproj|d:\\c#\\consolecalculator\\consolecalculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{72491591-FA44-4672-93B6-0F590332EC45}|ConsoleCalculator\\ConsoleCalculator.csproj|solutionrelative:consolecalculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72491591-FA44-4672-93B6-0F590332EC45}|ConsoleCalculator\\ConsoleCalculator.csproj|d:\\c#\\consolecalculator\\consolecalculator\\helpers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72491591-FA44-4672-93B6-0F590332EC45}|ConsoleCalculator\\ConsoleCalculator.csproj|solutionrelative:consolecalculator\\helpers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,13 +38,52 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Helpers.cs",
+              "DocumentMoniker": "D:\\C#\\ConsoleCalculator\\ConsoleCalculator\\Helpers.cs",
+              "RelativeDocumentMoniker": "ConsoleCalculator\\Helpers.cs",
+              "ToolTip": "D:\\C#\\ConsoleCalculator\\ConsoleCalculator\\Helpers.cs",
+              "RelativeToolTip": "ConsoleCalculator\\Helpers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T08:28:35.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "GameEngine.cs",
+              "DocumentMoniker": "D:\\C#\\ConsoleCalculator\\ConsoleCalculator\\GameEngine.cs",
+              "RelativeDocumentMoniker": "ConsoleCalculator\\GameEngine.cs",
+              "ToolTip": "D:\\C#\\ConsoleCalculator\\ConsoleCalculator\\GameEngine.cs",
+              "RelativeToolTip": "ConsoleCalculator\\GameEngine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T08:25:30.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "D:\\C#\\ConsoleCalculator\\ConsoleCalculator\\Menu.cs",
+              "RelativeDocumentMoniker": "ConsoleCalculator\\Menu.cs",
+              "ToolTip": "D:\\C#\\ConsoleCalculator\\ConsoleCalculator\\Menu.cs*",
+              "RelativeToolTip": "ConsoleCalculator\\Menu.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T08:22:20.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\C#\\ConsoleCalculator\\ConsoleCalculator\\Program.cs",
               "RelativeDocumentMoniker": "ConsoleCalculator\\Program.cs",
               "ToolTip": "D:\\C#\\ConsoleCalculator\\ConsoleCalculator\\Program.cs",
               "RelativeToolTip": "ConsoleCalculator\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-06T08:17:45.701Z",
               "EditorCaption": ""
