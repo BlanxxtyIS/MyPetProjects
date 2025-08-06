@@ -9,6 +9,7 @@ public class Menu
         var userChoice = "";
         while (userChoice != "Q")
         {
+            Console.Clear();
             Console.WriteLine("---------------------------------------");
             Console.WriteLine($"Привет, {username.ToUpper()}. Сегодня {date.DayOfWeek}. Я заполняю пробелы и читаю документацию с 0.\n");
             Console.WriteLine($@"Сыграем игру? Выбери:
@@ -31,7 +32,7 @@ Q - Quit the program");
                     engine.Substraction("Игра на вычитание:");
                     break;
                 case "M":
-                    engine.Multiplication("Выбрали M");
+                    engine.Multiplication("Игра на умножение:");
                     break;
                 case "D":
                     engine.Division("Игра на деление:");

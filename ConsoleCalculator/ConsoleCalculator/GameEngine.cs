@@ -1,4 +1,6 @@
-﻿namespace ConsoleCalculator;
+﻿using ConsoleCalculator.Models;
+
+namespace ConsoleCalculator;
 
 public class GameEngine
 {
@@ -20,6 +22,8 @@ public class GameEngine
             Console.WriteLine($"{firstNumber} + {secondNumber}");
             var result = Console.ReadLine();
 
+            result = Helpers.ValidateResults(result);
+
             if (int.Parse(result) == (firstNumber + secondNumber))
             {
                 score++;
@@ -34,7 +38,10 @@ public class GameEngine
         }
         Console.WriteLine($"Игра пройдена, ваш результат: {score}");
 
-        Helpers.AddToHistory(score, "AdditionGame");
+        Helpers.AddToHistory(score, GameType.Addition);
+
+        Console.WriteLine("Нажмите чтобы продолжить.");
+        Console.ReadLine();
     }
 
     public void Substraction(string message)
@@ -55,6 +62,8 @@ public class GameEngine
             Console.WriteLine($"{firstNumber} - {secondNumber}");
             var result = Console.ReadLine();
 
+            result = Helpers.ValidateResults(result);
+
             if (int.Parse(result) == (firstNumber - secondNumber))
             {
                 score++;
@@ -69,7 +78,10 @@ public class GameEngine
         }
         Console.WriteLine($"Игра пройдена, ваш результат: {score}");
 
-        Helpers.AddToHistory(score, "Substraction");
+        Helpers.AddToHistory(score, GameType.Substraction);
+
+        Console.WriteLine("Нажмите чтобы продолжить.");
+        Console.ReadLine();
     }
 
     public void Multiplication(string message)
@@ -87,6 +99,8 @@ public class GameEngine
             Console.WriteLine($"{firstNumber} * {secondNumber}");
             var result = Console.ReadLine();
 
+            result = Helpers.ValidateResults(result);
+
             if (int.Parse(result) == (firstNumber * secondNumber))
             {
                 score++;
@@ -101,7 +115,10 @@ public class GameEngine
         }
         Console.WriteLine($"Игра пройдена, ваш результат: {score}");
 
-        Helpers.AddToHistory(score, "Multiplication");
+        Helpers.AddToHistory(score, GameType.Multiplication);
+
+        Console.WriteLine("Нажмите чтобы продолжить.");
+        Console.ReadLine();
     }
 
     public void Division(string message)
@@ -118,6 +135,8 @@ public class GameEngine
             Console.WriteLine($"{firstNumber} / {secondNumber}");
             var result = Console.ReadLine();
 
+            result = Helpers.ValidateResults(result);
+
             if (int.Parse(result) == (firstNumber / secondNumber))
             {
                 Console.WriteLine("Верно! Нажмите чтобы продолжить.");
@@ -132,6 +151,9 @@ public class GameEngine
         }
         Console.WriteLine($"Игра пройдена, ваш результат: {score}");
 
-        Helpers.AddToHistory(score, "Division");
+        Helpers.AddToHistory(score, GameType.Division);
+
+        Console.WriteLine("Нажмите чтобы продолжить.");
+        Console.ReadLine();
     }
 }
